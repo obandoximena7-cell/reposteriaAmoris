@@ -1,0 +1,65 @@
+[
+  {
+    "titulo": "Chocolate Cherry Cake",
+    "precio": "$12",
+    "imagen": "../imagenes/choco.png",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["Chocolate", "Cerezas", "Clásico"]
+  },
+  {
+    "titulo": "Mixed Berry Cheesecake",
+    "precio": "$9",
+    "imagen": "../imagenes/raspberryy.png",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["Frutos Rojos", "Fresco"]
+  },
+  {
+    "titulo": "Raspberry Swirl",
+    "precio": "$11",
+    "imagen": "../imagenes/rasp.png",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["Frambuesa", "Mármol"]
+  },
+  {
+    "titulo": "Postre Maracuyá",
+    "precio": "$8",
+    "imagen": "../imagenes/maracuya.png",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["Maracuyá", "Tropical"]
+  },
+  {
+    "titulo": "Raspberry Cheesecake",
+    "precio": "$13",
+    "imagen": "../imagenes/raspberryy.png",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["Frambuesa", "Premium"]
+  },
+  {
+    "titulo": "Lemon Blueberry Cake",
+    "precio": "$10",
+    "imagen": "../imagenes/lemon.png",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["Limón", "Arándanos", "Fresco"]
+  },
+  {
+    "titulo": "Classic Tiramisu",
+    "precio": "$14",
+    "imagen": "../imagenes/tiramisu.png",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["Café", "Italiano", "Clásico"]
+  },
+  {
+    "titulo": "Mango Cheesecake",
+    "precio": "$11",
+    "imagen": "../imagenes/mango.png",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["Mango", "Tropical", "Cremoso"]
+  },
+  {
+    "titulo": "fresa slim",
+    "precio": "$11",
+    "imagen": "../imagenes/fresa.PNG",
+    "delivery": "Free Delivery until 20/06/2026",
+    "tags": ["fresa", "Tropical", "Cremoso"]
+  }
+]

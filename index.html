@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMORIS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+   <header class="header">
+    
+    <div class="menu container">
+        <a href="#" class="logo">+573147585446</a>
+        <h1>AMORIS & DESSERT</h1>
+        <nav class="navbar">
+            <ul>
+                <li><a href="../html/index.html">Inicio</a></li>
+                <li><a href="../html/categorias.html">Categorias</a></li>
+                <div class="indicador"></div>
+            </ul>
+        </nav>
+        
+        <div>
+            <ul>
+                <li class="submenu">
+                    <button id="open-cart" class="cart-button" aria-label="Abrir carrito">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<div id="cart-overlay" class="cart-overlay"></div>
+
+<aside id="cart-drawer" class="cart-drawer" aria-label="Carrito de Compras">
+    <div class="cart-drawer-header">
+        <div>
+            <h2>Tu Carrito</h2>
+            <p class="cart-subtitle">Revisa tus postres y elige tu método de pago</p>
+        </div>
+        <button id="close-cart" class="cart-close" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div id="carrito" class="cart-content">
+        <table id="lista-carrito">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <a href="#" id="vaciar-carrito" class="btn-2">Vaciar Carrito</a>
+        <a href="#" id="procesar-compra" class="btn-2 btn-checkout">Comprar 🛍️</a>
+        <div id="checkout-panel" style="display: none; margin-top: 20px;">
+            <h3 class="checkout-title">Finalizar compra</h3>
+            <div class="checkout-summary">Total: <span id="checkout-total">$0</span></div>
+            <form id="checkout-form" class="checkout-form">
+                <div class="grupo-formulario">
+                    <label for="nombre-titular">Nombre del Titular</label>
+                    <input type="text" id="nombre-titular" placeholder="Ej. Daniel Pinto">
+                </div>
+                <div class="grupo-formulario">
+                    <label for="metodo-seleccionado">Método de Pago</label>
+                    <select id="metodo-seleccionado">
+                        <option value="tarjeta">Tarjeta de Crédito / Débito 💳</option>
+                        <option value="nequi">Nequi 📱</option>
+                        <option value="daviplata">Daviplata 📱</option>
+                    </select>
+                </div>
+                <div id="campos-tarjeta">
+                    <div class="grupo-formulario">
+                        <label for="numero-tarjeta">Número de Tarjeta</label>
+                        <input type="text" id="numero-tarjeta" placeholder="0000 0000 0000 0000" maxlength="16">
+                    </div>
+                    <div class="fila-doble">
+                        <div class="grupo-formulario">
+                            <label for="fecha-exp">Fecha Exp.</label>
+                            <input type="text" id="fecha-exp" placeholder="MM/AA" maxlength="5">
+                        </div>
+                        <div class="grupo-formulario">
+                            <label for="codigo-cvv">CVV</label>
+                            <input type="password" id="codigo-cvv" placeholder="123" maxlength="3">
+                        </div>
+                    </div>
+                </div>
+                <div id="campos-nequi" style="display: none;">
+                    <div class="grupo-formulario">
+                        <label for="numero-nequi">Número de Celular Nequi</label>
+                        <input type="text" id="numero-nequi" placeholder="Ej. 3001234567" maxlength="10">
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="pin-nequi">PIN Nequi</label>
+                        <input type="password" id="pin-nequi" placeholder="4 dígitos" maxlength="4">
+                    </div>
+                </div>
+                <div id="campos-daviplata" style="display: none;">
+                    <div class="grupo-formulario">
+                        <label for="numero-daviplata">Número de Celular Daviplata</label>
+                        <input type="text" id="numero-daviplata" placeholder="Ej. 3001234567" maxlength="10">
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="pin-daviplata">PIN Daviplata</label>
+                        <input type="password" id="pin-daviplata" placeholder="4 dígitos" maxlength="4">
+                    </div>
+                </div>
+                <button type="submit" class="btn-1 btn-pagar">Confirmar Pago 🚀</button>
+            </form>
+        </div>
+    </div>
+</aside>
+
+<div class="carrusel">
+    <div class="carrusel-grande">
+        <div class="carrusel-item active">
+            <img src="../imagenes/CARRUSEL1.jpeg" alt="Primera diapositiva">
+        </div>
+        <div class="carrusel-item">
+            <img src="../imagenes/carrusel2.jpeg" alt="Segunda diapositiva">
+        </div>
+        <div class="carrusel-item">
+            <img src="../imagenes/CARRUSEL3.jpg" alt="Tercera diapositiva">
+        </div>
+    </div>
+    <div class="carrusel-dots"></div>
+</div>
+
+
+<section class="oferts container">
+<div class="ofert-1">
+    <img src="../imagenes/postre7.png" alt="Oferta de postre 1">
+    <h3>oferta</h3>
+    <p>premiun</p>
+</div>
+<div class="ofert-1">
+    <img src="../imagenes/postre4.png" alt="Imagen de oferta pendiente">
+    <h3>oferta</h3>
+    <p>premiun</p>
+</div>
+<div class="ofert-1">
+    <img src="../imagenes/postre5png.png" alt="Imagen de oferta pendiente">
+    <h3>oferta</h3>
+    <p>premiun</p>
+</div>
+<div class="ofert-1">
+    <img src="../imagenes/postre6.png" alt="Imagen de oferta pendiente">
+    <h3>oferta</h3>
+    <p>premiun</p>
+</div>
+</section>
+<main class="products container" id="lista-1">
+    <div class="products-content">
+
+        <div class="product">
+            <img src="../imagenes/postre3.png" alt="Postre destacado 1">
+            <div class="product-txt">
+                <h3>producto</h3>
+                <p class="precio">$20</p>
+                <a href="#" class="agregar-carrito btn-2" data-id="1">agregar </a>
+            </div>
+         </div>
+         <div class="product">
+            <img src="../imagenes/postre2.webp" alt="Postre destacado 2">
+            <div class="product-txt">
+                <h3>producto</h3>
+                <p class="precio">$25</p>
+                <a href="#" class="agregar-carrito btn-2" data-id="2">agregar </a>
+            </div>
+          </div>
+
+        <div class="product">
+            <img src="../imagenes/postre2.png" alt="Postre destacado 3">
+            <div class="product-txt">
+                <h3>producto</h3>
+                <p class="precio">$28</p>
+                <a href="#" class="agregar-carrito btn-2" data-id="3">agregar </a>
+            </div>
+        </div>
+        <div class="product">
+            <img src="../imagenes/postre2.png" alt="Postre destacado 4">
+            <div class="product-txt">
+                <h3>producto</h3>
+                <p class="precio">$23</p>
+                <a href="#" class="agregar-carrito btn-2" data-id="4">agregar </a>
+            </div>
+        </div>
+    </div>
+</main>
+<section class="service">
+    <div class="service-1">
+        <model-viewer 
+            src="sakura_cake_roll.glb"
+            camera-controls 
+            auto-rotate 
+            shadow-intensity="1" 
+            style="width: 100%; height: 500px;">
+        </model-viewer>
+    </div>
+    <div class="service-2">
+        <model-viewer 
+            src="midnight_slice_-_cake.glb"
+            camera-controls 
+            auto-rotate 
+            shadow-intensity="1" 
+            style="width: 100%; height: 500px;">
+        </model-viewer>
+    </div>
+</section>
+
+
+
+<section class="information container">
+    <div class="information-content">
+        <div class="information-1">
+            <img src="../imagenes/i1 (1).svg" alt="Icono información 1">
+            <h3> conocenos</h3>
+    <p>nosotros</p>
+    </div>
+
+        <div class="information-1">
+            <img src="../imagenes/i2.svg" alt="Icono información">
+             <h3> personalizados</h3>
+            <p>
+            productos
+            </p>
+        </div>
+
+        <div class="information-2">
+            <img src="../imagenes/i3.svg" alt="Icono información 3">
+             <h3>domicilios</h3>
+            <p>envios a toda colombia</p>
+            </div>
+         </div>
+</section>
+
+
+
+
+<footer class="footer">
+
+<section class="contact container">
+<form>
+    <input type="email" name="email" placeholder="correo" aria-label="Correo electrónico">
+    <input type="submit" class="btn-3" value="Enviar">
+</form>
+</section>
+
+    <div class="footer-content container">
+        <div class="link">
+            <h3>lorem</h3>
+            <ul>
+                <li><a href="#">lorem</a></li>
+                <li><a href="#">lorem</a></li>
+                <li><a href="#">lorem</a></li>
+            </ul>
+        </div>
+        <div class="link">
+            <h3>lorem</h3>
+            <ul>
+                <li><a href="#">lorem</a></li>
+                <li><a href="#">lorem</a></li>
+                <li><a href="#">lorem</a></li>
+            </ul>
+        </div>
+        <div class="link">
+            <h3>lorem</h3>
+            <ul>
+                <li><a href="#">lorem</a></li>
+                <li><a href="#">lorem</a></li>
+                <li><a href="#">lorem</a></li>
+            </ul>
+        </div>
+        <div class="link">
+            <h3>lorem</h3>
+            <ul>
+                <li><a href="#">lorem</a></li>
+                <li><a href="#">lorem</a></li>
+                <li><a href="#">lorem</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+<script src="../js/script-fixed.js"></script>
+</body>
+</html>
